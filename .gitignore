@@ -17,6 +17,10 @@ checkpoints/
 
 *.zip
 
+# Extra files Kaggle adds to its output
+__huggingface_repos__.json
+__results___files/
+
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
