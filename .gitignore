@@ -1,0 +1,29 @@
+# Dataset: must never be uploaded, raw or cleaned
+SentNoB Dataset/
+Train.csv
+Val.csv
+Test.csv
+*clean*.csv
+*.parquet
+
+*ssessment*
+*ake-home*
+
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+*.zip
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
